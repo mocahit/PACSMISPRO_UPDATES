@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
-  "description": "New PDF layout added and bugs fixed.",
-  "url": "https://github.com/mocahit/PACSMISPRO_UPDATES/releases/download/1.0.3/PAXMISPRO.exe"
+  "version": "2.0.2",
+  "description": "Added Integration Data Check, Date Parsing Fix & Silent Auto-Update.",
+  "url": "https://github.com/mocahit/PACSMISPRO_UPDATES/releases/download/v2.0.2/PACSMISPro_Setup.exe"
 }
